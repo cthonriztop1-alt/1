@@ -29,7 +29,7 @@ local function D(str)
 end
 
 local KEY = D("V29vZE1hc3RlcktleV8yMDI2")
-local JSDELIVR = D("aHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL2N0aG9ucml6dG9wMS1hbHQvMUBtYWluL3BheWxvYWQuYjY0")
+local JSDELIVR = D("aHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL2N0aG9ucml6dG9wMS1hbHQvMUBtYWluL3BheWxvYWQuYjY0P3Y9Mg==")
 local GITHUB = D("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2N0aG9ucml6dG9wMS1hbHQvMS9yZWZzL2hlYWRzL21haW4vcGF5bG9hZC5iNjQ=")
 local WORKER = D("aHR0cHM6Ly93b29kLnFwcXA2Nzgud29ya2Vycy5kZXYvP2s9Y2hhbmdlX3RoaXNfc2VjcmV0XzlmM2EyYw==")
 
@@ -92,8 +92,8 @@ local override = type(getgenv) == "function" and getgenv().WoodCloudURL or nil
 if type(override) == "string" and override ~= "" then
     sources[#sources + 1] = override
 end
-sources[#sources + 1] = JSDELIVR
 sources[#sources + 1] = GITHUB
+sources[#sources + 1] = JSDELIVR
 sources[#sources + 1] = WORKER
 
 local enc
